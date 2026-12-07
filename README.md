@@ -7,3 +7,4 @@
   - git config --global user.name "프로필 이름"
   - git config --global user.email "이메일 주소"
   - git config --global --list
+
