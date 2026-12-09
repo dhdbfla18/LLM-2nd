@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>온라인 문의</title>
+</head>
+<body>
+    <form action="/">
+        <fieldset>
+            <legend>온라인 문의</legend>
+
+            <p>
+                <label for="type">문의 유형</label>
+                <select name="type" id="type" required>
+                    <option value="service">서비스 문의</option>
+                    <option value="error">오류 신고</option>
+                    <option value="etc">기타</option>
+                </select>
+            </p>
+
+            <p>심각도</p>
+            <p>
+                <input type="radio" name="low" id="level" value="low">
+                <label for="low">낮음</label>
+                <input type="radio" name="middle" id="level" value="middle">
+                <label for="low">보통</label>
+                <input type="radio" name="high" id="level" value="high">
+                <label for="low">높음</label>
+            </p>
+            <p>
+                <label for="date">발생 날짜</label>
+                <input type="date" name="date" id="date" required>
+            </p>
+            <p>
+                <label for="content">문의 내용</label>
+                <textarea name="content" id="content" rows="6" required></textarea>
+            </p>
+            <p>
+                <label for="file">파일 첨부</label>
+                <input type="file" name="file" id="file" accept=".pdf,image/*">
+            </p>
+
+            <button type="submit">제출</button>
+            <button type="reset">초기화</button>
+        </fieldset>
+    </form>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>회원가입</title>
+</head>
+<body>
+    <form action="/">
+        <h3>회원가입</h3>
+        <p>
+            <label for="name">이름</label>
+            <input type="text" required>
+        </p>
+        <p>
+            <label for="email">이메일</label>
+            <input type="email" required>
+        </p>
+        <p>
+            <label for="pw">비밀번호</label>
+            <input type="password" required>
+        </p>
+        <p>
+            <label for="date">생년월일</label>
+            <input type="date" required>
+        </p>
+
+        <h4>소속, 역할</h4>
+        <p>
+            <label for="dept">소속</label>
+            <select name="dept" id="dept">
+                <option value="a1">소속1</option>
+                <option value="a2">소속2</option>
+                <option value="a3">소속3</option>
+            </select>
+        </p>
+        <p>
+            <input type="radio" id="b1" name=role value="b1">
+            <label for="b1">역할1</label>
+
+            <input type="radio" id="b2" name=role value="b2">
+            <label for="b2">역할2</label>
+
+            <input type="radio" id="b3" name=role value="b3">
+            <label for="b3">역할3</label>
+        </p>
+        <p>
+            <input type="checkbox" id="html" name="interest" value="html">
+            <label for="html">HTML</label>
+            <input type="checkbox" id="css" name="interest" value="css">
+            <label for="css">CSS</label>
+            <input type="checkbox" id="js" name="interest" value="js">
+            <label for="js">JavaScript</label>
+        </p>
+        <p>
+            <label for="memo">비고</label>
+            <textarea name="memo" id="memo" rows="4"></textarea>
+        </p>
+
+        <button type="submit">등록</button>
+        <button type="reset">초기화</button>
+    </form>
+</body>
+</html>

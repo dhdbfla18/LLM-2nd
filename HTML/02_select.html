@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>select, label</title>
+</head>
+<body>
+    <h1>select, label, id, for</h1>
+    <p>
+        <select name="course" id="course">
+            <optgroup label="프론트엔드">
+                <option value="html">HTML</option>
+                <option value="css">CSS</option>
+            </optgroup>
+            <optgroup label="백엔드">
+                <option value="node">Node.js</option>
+                <option value="py">Python</option>
+            </optgroup>
+        </select>
+    </p>
+
+    <p>
+        <label for="uname">사용자명
+            <input type=text id="uname" name="name">
+        </label>
+    </p>
+    <p>
+        <label>
+            이름
+        <input type="text">
+        </label>
+    </p>
+    <p>label 태그는 글자를 클릭하면 연결된 입력창에 초점이 이동한다</p>
+
+    <form action="/">
+        <!-- fieldset -->
+        <fieldset>
+            <legend>문의 내용 입력</legend>
+            <p>
+                <label for="memo">비고</label>
+                <textarea name="memo" id="memo" rows="4"></textarea>
+                <p>
+                    <!-- form 태그 안에서 button 기본 타입: submit -->
+                    <button type="submit">제출</button>
+                    <button type="reset">초기화</button>
+                    <button type="button">일반</button>
+                </p>
+            </p>
+        </fieldset>
+    </form>
+</body>
+</html>
