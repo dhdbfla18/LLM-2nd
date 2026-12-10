@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        h3:hover {
+            background-color: #333;
+            color: white;
+        }
+        textarea:focus {
+            background-color: #fff2cc;
+        }
+        #red:checked + span {
+            background-color: red;
+        }
+        #bule:checked + span {
+            background-color: blue;
+        }
+        #yellow:checked + span {
+            background-color: yellow;
+        }
+        button:active {
+            background-color: #333;
+            color: white;
+        }
+    </style>
+    <title>종합실습</title>
+</head>
+<body>
+    <h3>건의 사항을 적어주세요!</h3>
+
+    <textarea name="memo" id="memo" rows="6" placeholder="건의 사항🎈"></textarea>
+
+    <div>
+        <input type="checkbox" id="red"><span>빨강</span>
+        <input type="checkbox" id="bule"><span>파랑</span>
+        <input type="checkbox" id="yellow"><span>노랑</span>
+        <button type="submit">제출</button>
+    </div>
+</body>
+</html>

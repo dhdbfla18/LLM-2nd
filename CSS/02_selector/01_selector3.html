@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>가상 선택자</title>
+    <style>
+        /* 사용자 행동 */
+        .box {
+            width: 100px;
+            height: 100px;
+            background-color: red;
+        }
+        .box:hover {
+            /* 마우스가 올라갔을 때 */
+            background-color: aqua;
+        }
+        .box:active{
+            /* 마우스를 클릭하고 있는 동안 */
+            background-color: aquamarine;
+        }
+        input:focus {
+            /* 포커스를 받았을 때 */
+            background-color: blue;
+        }
+        
+        .fruits span:first-child {
+            /* 부모 요소의 첫번째 자식인 경우에 선택 */
+            color: red;
+        }
+        .fruits h3:last-child{
+            /* 부모 요소의 마지막 자식인 경우에 선택 */
+            color: green;
+        }
+        .fruits *:nth-child(2n) {
+            /* n: 0부터 시작 */
+            background-color: beige;
+        }
+        .fruits *:not(span) {
+            font-weight: bold;
+        }
+
+        /* 가상 요소 선택자 */
+        .box2::before {
+            content: '앞! ';
+        }
+        .box2::after {
+            content: ' 뒤!';
+        }
+
+        /* 속성 선택자 */
+        [disabled] {
+            background-color: gray;
+        }
+        [type="text"] {
+            color: red;
+        }
+
+
+    </style>
+</head>
+<body>
+    <!-- 사용자 행동 -->
+     <div class="box"></div>
+     <input type="text">
+
+     <!-- 요소의 상황 -->
+      <div class="fruits">
+        <span>딸기</span>
+        <span>수박</span>
+        <div>오렌지</div>
+        <p>망고</p>
+        <h3>사과</h3>
+      </div>
+
+      <!-- 가상 요소 선택자 -->
+       <div class="box2">Box 안</div>
+
+       <!-- 속성 선택자 -->
+        <input type="text" value="입력 안함" disabled>
+</body>
+</html>
