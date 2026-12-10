@@ -15,9 +15,6 @@
 .font-demo-parent {
     font-size: 20px;
 }
-.font-demo-px {
-    font-size: 20px;
-}
 .font-demo-em {
     font-size: 2em;
 }
@@ -38,7 +35,7 @@
     font-weight: 700;
 }
 
-.font-demo-limeheight {
+.font-demo-lineheight {
     font-size: 16px;
     line-height: 4;
 }
