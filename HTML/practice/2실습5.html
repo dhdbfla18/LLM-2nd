@@ -6,28 +6,33 @@
     <title>온라인 문의</title>
 </head>
 <body>
-    <form action="/">
+    <form>
         <fieldset>
             <legend>온라인 문의</legend>
 
             <p>
                 <label for="type">문의 유형</label>
                 <select name="type" id="type" required>
+                    <option value="" selected disabled>문의 유형을 입력하세요</option>
                     <option value="service">서비스 문의</option>
                     <option value="error">오류 신고</option>
                     <option value="etc">기타</option>
                 </select>
             </p>
-
+        </fieldset><br/>
+        <fieldset>
             <p>심각도</p>
             <p>
-                <input type="radio" name="low" id="level" value="low">
+                <input type="radio" name="level" id="low" value="low">
                 <label for="low">낮음</label>
-                <input type="radio" name="middle" id="level" value="middle">
+                <input type="radio" name="level" id="middle" value="middle">
                 <label for="low">보통</label>
-                <input type="radio" name="high" id="level" value="high">
+                <input type="radio" name="level" id="high" value="high">
                 <label for="low">높음</label>
             </p>
+        </fieldset>
+
+        <div>
             <p>
                 <label for="date">발생 날짜</label>
                 <input type="date" name="date" id="date" required>
@@ -43,7 +48,7 @@
 
             <button type="submit">제출</button>
             <button type="reset">초기화</button>
-        </fieldset>
+        </div>
     </form>
 </body>
 </html>
