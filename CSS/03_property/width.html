@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>width, height, calc</title>
+</head>
+
+<body>
+    <!-- width, height -->
+    <div style="background-color: aqua; width: 100vw; height: 100px;"></div>
+
+    <!-- max-width & min-width/height -->
+    <div style="background-color: orange; width: calc(30vw - 100px); height: 30vw;" max-width: 400px; min-width: 200px;>
+    </div>
+
+    <!-- border -->
+    <div style="border: 2px solid black; width: 200px; height: 200px; border-radius: 10px;"></div>
+
+    <!-- box-sizing -->
+    <div style="background-color: red; width: 200px; height: 200px; box-sizing: content-box; padding: 20px;">content-box</div>
+    <div style="background-color: blue; width: 200px; height: 200px; box-sizing: border-box; padding: 20px;">border-box</div>
+</body>
+
+</html>

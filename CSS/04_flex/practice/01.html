@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>flex-direction</title>
+    <style>
+        .container {
+            height: 500px;
+            width: 500px;
+            background-color: yellow;
+            display: flex;
+
+            /* flex-direction: row; */
+            /* flex-direction: column; */
+            flex-direction: row-reverse;
+        }
+        
+        .box {
+            height: 100px;
+            width: 100px;
+        }
+    
+        .a1 {
+            background-color: aqua;
+        }
+        .a2 {
+            background-color: blue;
+        }
+        .a3 {
+            background-color: brown;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box a1">1</div>
+        <div class="box a2">2</div>
+        <div class="box a3">3</div>
+    </div>
+</body>
+</html>

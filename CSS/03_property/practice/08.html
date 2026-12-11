@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        .box {
+            height: 200px;
+            width: 200px;
+            display: inline-block;
+            background-color: blue;
+        }
+        .of1 {
+            white-space: nowrap; 
+            overflow: hidden; 
+            text-overflow: ellipsis;
+        }
+        .of2 {
+            height: 100px;
+            overflow: auto;
+        }
+    </style>
+    <title>overflow</title>
+</head>
+<body>
+    <div class=" box of1">Lorem ipsum dolor sit amet consectetur adipisicing elit. Deserunt, beatae minima quaerat at rerum error cumque dolor suscipit culpa dolores alias recusandae eligendi, ducimus quisquam earum magni quis sint aspernatur.</div>
+    <div class="box of2">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Molestiae sunt deleniti, necessitatibus laboriosam qui esse quia asperiores! Beatae enim voluptatum, reiciendis, quidem accusantium voluptas est blanditiis maxime, nam quasi amet.</div>
+</body>
+</html>

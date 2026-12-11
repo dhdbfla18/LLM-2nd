@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>flex-header</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            padding: 30px;
+        }
+        header {
+            display: flex;
+            background-color: aliceblue;
+            flex: content;
+            margin: 30px;
+            padding: 10px;
+            font-weight: bold;
+        }
+        .h1 {
+            justify-content: space-between;
+        }
+
+        .h2 {
+            justify-content: space-between;
+        }
+
+        .h3 {
+            justify-content: space-between;
+        }
+
+        .h4 {
+            justify-content: space-between;
+        }
+        span {
+            padding: 3px;
+        }
+    </style>
+</head>
+<body>
+    <header class="h1">
+        <div class="logo">LOGO</div>
+        <div class="menu"><span>MENU1</span><span>MENU2</span><span>MENU3</span></div>
+    </header>
+
+    <header class="h2">
+        <span>MENU1</span><span>MENU2</span><span>MENU3</span>
+    </header>
+
+    <header class="h3">
+        <div class="logo">LOGO</div>
+        <div class="menu"><span>MENU1</span><span>MENU2</span><span>MENU3</span></div>
+        <div class="login">LOGIN</div>
+    </header>
+
+    <header class="h4">
+        <div class="logomenu"><span>LOGO</span><span>MENU1</span><span>MENU2</span><span>MENU3</span></div>
+        <div class="loginsignup"><span>LOGIN</span><span>SIGNUP</span></div>
+    </header>
+</body>
+</html>

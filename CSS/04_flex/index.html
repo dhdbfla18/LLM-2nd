@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        div div {
+            width: 100px;
+            height: 100px;
+        }
+        .container {
+            background-color: green;
+            width: 500px;
+            height: 300px;
+            display: flex;
+
+            /* flex-direction : 주축 방향 */
+            flex-direction: row;
+
+            /* felx-wrap : 줄바꿈 (기본은 줄바꿈 없음) */
+            flex-wrap: wrap;
+
+            /* justity-content : 주축 기준 정렬 */
+            justify-content: flex-end;
+
+            /* align-items : 교차축 기준 한줄 정렬*/
+            align-items: center;
+
+            /* alidn-items : 교차축 기준 여러줄 정렬 */
+            align-content: center;
+        }
+
+        .div1 {
+            background-color: red;
+        }
+        .div2 {
+            background-color: orange;
+        }
+        .div3 {
+            background-color: yellow;
+        }
+        .div4 {
+            background-color: blue;
+        }
+    </style>
+    <title>Flex</title>
+</head>
+<body>
+    <div class="container">
+        <div class="div1"></div>
+        <div class="div2"></div>
+        <div class="div3"></div>
+        <div class="div4"></div>
+        <div class="div3"></div>
+        <div class="div4"></div>
+    </div>
+</body>
+</html>

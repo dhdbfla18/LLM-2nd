@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        .square {
+            width: 100px;
+            height: 100px;
+            border: 1px solid;
+            display: inline-block;
+        }
+        .d-none {
+            display: none;
+        }
+        .invisible {
+            visibility: hidden;
+            background-color: orangered;
+        }
+        .invisible:hover {
+            visibility: visible;
+        }
+        .opacity-0 {
+            opacity: 0;
+            background-color: aqua;
+        }
+        .opacity-0:hover {
+            opacity: 1;
+        }
+
+        .scroll {
+            /* overflow: scroll; */
+            overflow: auto;
+        }
+    </style>
+    <title>visibility, overflow</title>
+</head>
+<body>
+    <div class="square">original</div>
+    <div class="square d-none">d-none</div>
+    <div class="square invisible">invisible</div>
+    <div class="square opacity-0">opacity-0</div>
+    <div class="square">original</div>
+
+    <h4>overflow</h4>
+    <div class="square scroll">
+        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Reprehenderit voluptatem sunt cupiditate sapiente maiores perferendis voluptatum iusto iure. Perspiciatis doloremque culpa harum debitis rem possimus quae quibusdam fuga dolore ullam.
+    </div>
+</body>
+</html>
