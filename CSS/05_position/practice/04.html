@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>배경 적용</title>
+    <style>
+        .lion {
+            height: 500px;
+            width: 800px;
+            background-color: skyblue;
+        }
+        .lion {
+            background-image: url(https://www.nicepng.com/png/full/317-3179513_21-.png);
+        }
+        .a1 {
+            background-repeat: repeat-x;
+            background-position: center;
+            margin: 10px;
+        }
+
+        .a2 {
+            background-repeat: no-repeat;
+            background-size: contain;
+            background-position: 100px 30px;
+            margin: 10px;
+        }
+
+        .a3 {
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            margin: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="lion a1">1번</div>
+
+    <div class="lion a2">2번</div>
+
+    <div class="lion a3">3번</div>
+</body>
+</html>

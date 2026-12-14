@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>그리드 실습</title>
+    <style>
+        * {
+            margin: 0px;
+            padding: 0px;
+        }
+        .container {
+            display: grid;
+            width: 100%;
+            height: 100vh;
+            grid-template-columns: repeat(6, 1fr);
+            grid-template-rows: 1fr 1fr 1fr 1fr;
+        }
+
+        .box {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .a1 {
+            background-color: #f94144;
+            grid-column: 1 / span 6;
+        }
+        .a2 { 
+            background-color: #f3722c;
+            grid-row: 2/4;
+        }
+        .a3 {
+            background-color: #f9c74f;
+            grid-column: 3/7;
+        }
+        .a4 {
+            background-color: #43aa8b;
+            grid-column: 3/5;
+        }
+        .a5 {
+            background-color: #f8961e;
+            grid-column: 5/7;
+        }
+        .a6 {
+            background-color: #90be6d;
+            grid-row: 2/4;
+        }
+        .a7 {
+            background-color: #4444ff;
+            grid-column: 1/7;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box a1">#F94144</div>
+        <div class="box a2">#F3722C</div>
+        <div class="box a3">#F9C74F</div>
+        <div class="box a4">#F43AA8B</div>
+        <div class="box a5">#F8961E</div>
+        <div class="box a6">#90BE6D</div>
+        <div class="box a7">#4444FF</div>
+    </div>
+</body>
+</html>
