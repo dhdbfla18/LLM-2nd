@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>header 만들기</title>
+    <style>
+        header {
+            height: 100px;
+            background-color: azure;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+        }
+        div {
+            align-items: center;
+            justify-content: center;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+            font-weight: bold;
+        }
+
+        @media screen and (max-width: 768px) {
+            header {
+                height: 60px;
+                flex-direction: column;
+            }
+            nav ul {
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                font-weight: unset;
+                background-color: aliceblue;
+                width: 100vw;
+                padding: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div>홈</div>
+        <nav>
+            <ul>
+                <li>메뉴1</li>
+                <li>메뉴2</li>
+                <li>메뉴3</li>
+                <li>메뉴4</li>
+            </ul>
+        </nav>
+</body>
+</html>
