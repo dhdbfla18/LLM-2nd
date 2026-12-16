@@ -50,3 +50,41 @@ for(let i=0; i<=10000;i++){if(i%13===0 && i%2===1){console.log(i)}}
 
 // for 문 구구단
 for(let i=1; i<10; i++) {for(let j=1; j<10; j++){console.log(`${i} * ${j} = ${i * j}`);}}
+
+
+
+// 2 또는 5의 배수
+let sum = 0
+for (let i=0; i<=100;i++){ if (i%2===0 || i%5===0) {sum+=i;}}
+
+
+
+// multiply() - 함수 선언문
+function multiply(a, b) {return a * b;}
+console.log(multiply(6, 7));
+
+
+
+// square() - 함수 표현식
+let square = function(num) {console.log(num * num)}
+console.log(9);
+
+
+
+// 배열과 반복
+let arr = [];
+for(let i=1; i<=100; i++){arr.push(i);}
+// for 문
+let plus = 0;
+for(let i =0; i< arr.length; i++) {plus += arr[i];}
+// for...of 문
+let plus2 = 0;
+for(let num of arr){ plus2 += num}
+// forEach
+let plus3 = 0;
+arr.forEach((num) => {plus3 += num})
+
+console.log(plus, plus2, plus3);
+
+
+
