@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>방명록</title>
+</head>
+<body>
+    <p>방명록 입니다.</p>
+    <br />
+    <div>
+        <label>
+            작성자<input type="text" id="writer">
+        </label>
+    </div>
+    <div>
+        <label>
+            내용<input type="text" id="content">
+        </label>
+    </div>
+
+    <br />
+    <button id="writeBtn">작성</button>
+    <br />
+
+    <table border="1">
+        <thead>
+            <tr>
+                <td>번호</td>
+                <td>작성자</td>
+                <td>내용</td>
+                <td>작성일</td>
+            </tr>
+        </thead>
+        <tbody id="list"></tbody>
+    </table>
+
+    <script>
+        const writer = document.getElementById("writer");
+        const content = document.getElementById("content");
+        const list = document.getElementById("list");
+
+        document.getElementById("writeBtn").addEventListener("click",()=>{
+            const tr = document.createElement("tr")
+            const no = document.createElement("td")
+            const name = document.createElement("td")
+            const text = document.createElement("td")
+            const date = document.createElement("td")
+
+            no.textContent = list.children.length + 1;
+            name.textContent = writer.value;
+            text.textContent = content.value;
+            date.textContent = new Date().toLocaleString("ko-KR")
+
+            tr.append (no,name,text,date);
+            list.append (tr);
+
+            writer.value = "";
+            content.value = "";
+
+        });
+    </script>
+</body>
+</html>

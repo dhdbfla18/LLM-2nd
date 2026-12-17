@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>계산기</title>
+</head>
+<body>
+    <div>
+        <label>
+            값1: <input type="number" id="value1">
+        </label>
+    </div>
+    <div>
+        <label>
+            값2: <input type="number" id="value2">
+        </label>
+    </div>
+    <div>
+        <label>
+            연산자: <input type="text" id="operator" placeholder="+ - * /">
+        </label>
+    </div>
+    <div>
+        <label>
+            결과: <input type="text" id="result" readonly>
+        </label>
+    </div>
+    <br />
+
+    <button id="calcBtn">계산하기</button>
+    <button id="resetBtn">초기화</button>
+
+    <script>
+        const v1 = document.getElementById("value1");
+        const v2 = document.getElementById("value2");
+        const opEl = document.getElementById("operator");
+        const res = document.getElementById("result");
+
+        document.getElementById("calcBtn").addEventListener("click",()=>{
+            const a = Number(v1.value);
+            const b = Number(v2. value);
+            const op = opEl.value.trim();
+            let out;
+
+            if(op==="+") out = a + b;
+            else if (op==="-") out = a - b;
+            else if (op==="*") out = a * b;
+            else if (op==="/") out = b===0 ? "0으로 나눌 수 없음" : a / b;
+            else out = "연산자 오류";
+
+            res.value = out;
+        })
+
+        document.getElementById("resetBtn").addEventListener("click",()=>{
+            v1.value=""; v2.value=""; opEl.value=""; res.value="";
+        });
+    </script>
+
+</body>
+
+
+</html>

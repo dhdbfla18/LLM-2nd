@@ -1,16 +1,16 @@
 function call(name){
-    return new Promise((resolve,reject)=>setTimeout(()=>{console.log(name);resolve(name);},1000));}
+    return new Promise((resolve,reject)=>setTimeout(()=> {console.log(name);resolve(name);},1000));}
 
 function back(){
-    return new Promise((resolve,reject)=>setTimeout(()=>    {console.log('back');resolve('back');},1000));}
+    return new Promise((resolve,reject)=>setTimeout(()=> {console.log('back');resolve('back');},1000));}
 
-    function hell(){
-    return new Promise((resolve,reject)=>setTimeout(()=>{;resolve('callback hell');},1000));}
+function hell(){
+    return new Promise((resolve,reject)=>setTimeout(()=> {;resolve('callback hell');},1000));}
 
 call ('kim')
-    .then(function(name){console.log(name + '반가워'); return back();}) 
+    .then(function(name){console.log(name + ' 반가워'); return back();}) 
     .then(function(txt){console.log(txt + '을 실행했구나'); return hell();})
-    .then(function(message){console.log('여기는' +message);})
+    .then(function(message){console.log('여기는 ' + message);})
 
 
 
@@ -19,7 +19,7 @@ async function exec() {
   console.log(name + ' 반가워');
 
   let txt = await back();
-  console.log(txt + ' 을 실행했구나');
+  console.log(txt + '을 실행했구나');
 
   let message = await hell();
   console.log('여기는 ' + message);
@@ -28,10 +28,10 @@ async function exec() {
 exec();
 
 
-function changeColor(color){return new Promise(function(resolve, reject){setTimeout(function(){document.body.style.backgroundColor = color; resolve();},1000);});} 
+// function changeColor(color){return new Promise(function(resolve, reject){setTimeout(function(){document.body.style.backgroundColor = color; resolve();},1000);});} 
 
-changeColor('red')
-.then(function () {return changeColor('orange');})
-.then(function () {return changeColor('yellow');})
-.then(function () {return changeColor('green');})
-.then(function () {return changeColor('blue');});
+// changeColor('red')
+// .then(function () {return changeColor('orange');})
+// .then(function () {return changeColor('yellow');})
+// .then(function () {return changeColor('green');})
+// .then(function () {return changeColor('blue');});
